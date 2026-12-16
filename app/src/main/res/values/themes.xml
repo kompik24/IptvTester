@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.IptvTester" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#FF0F1117</item>
+        <item name="android:navigationBarColor">#FF0F1117</item>
+        <item name="android:windowBackground">#FF0F1117</item>
+        <item name="android:colorPrimary">#FF4A7CFF</item>
+    </style>
+</resources>
